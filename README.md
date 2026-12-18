@@ -1,4 +1,4 @@
-# GoHost — FOSSBilling Server Manager untuk GoPanel STB
+# GoPanel — FOSSBilling Server Manager untuk GoPanel STB
 
 Kompatibilitas kode: kontrak FOSSBilling **0.8.9** (rilis 0.x lain perlu diuji). PHP 8.1+ dan ekstensi cURL diperlukan. Paket ini **tidak** mengubah GoPanel atau memasang FOSSBilling; API GoPanel `/api/v1` harus sudah tersedia.
 
